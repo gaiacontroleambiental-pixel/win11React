@@ -118,7 +118,7 @@ export const EdgeMenu = () => {
         app={wnapp.action}
         icon={wnapp.icon}
         size={wnapp.size}
-        name="Browser"
+        name="Microsoft Edge"
         float
       />
       <div className="windowScreen flex flex-col">
